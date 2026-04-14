@@ -1,0 +1,114 @@
+[
+  {
+    "model": "school.teacher",
+    "pk": 1,
+    "fields": {
+      "name": "Иван Петров",
+      "subject": "Математика"
+    }
+  },
+  {
+    "model": "school.teacher",
+    "pk": 2,
+    "fields": {
+      "name": "Мария Сидорова",
+      "subject": "Литература"
+    }
+  },
+  {
+    "model": "school.teacher",
+    "pk": 3,
+    "fields": {
+      "name": "Сергей Смирнов",
+      "subject": "Физика"
+    }
+  },
+  {
+    "model": "school.teacher",
+    "pk": 4,
+    "fields": {
+      "name": "Анна Кузнецова",
+      "subject": "Химия"
+    }
+  },
+  {
+    "model": "school.teacher",
+    "pk": 5,
+    "fields": {
+      "name": "Дмитрий Волков",
+      "subject": "История"
+    }
+  },
+  {
+    "model": "school.student",
+    "pk": 1,
+    "fields": {
+      "name": "Александр Иванов",
+      "group": "10А",
+      "teachers": [1, 2]
+    }
+  },
+  {
+    "model": "school.student",
+    "pk": 2,
+    "fields": {
+      "name": "Елена Петрова",
+      "group": "10А",
+      "teachers": [2, 3]
+    }
+  },
+  {
+    "model": "school.student",
+    "pk": 3,
+    "fields": {
+      "name": "Михаил Сидоров",
+      "group": "10Б",
+      "teachers": [1, 3]
+    }
+  },
+  {
+    "model": "school.student",
+    "pk": 4,
+    "fields": {
+      "name": "Ольга Смирнова",
+      "group": "10Б",
+      "teachers": [3, 4]
+    }
+  },
+  {
+    "model": "school.student",
+    "pk": 5,
+    "fields": {
+      "name": "Дмитрий Козлов",
+      "group": "11А",
+      "teachers": [4, 5]
+    }
+  },
+  {
+    "model": "school.student",
+    "pk": 6,
+    "fields": {
+      "name": "Анастасия Новикова",
+      "group": "11А",
+      "teachers": [5, 1]
+    }
+  },
+  {
+    "model": "school.student",
+    "pk": 7,
+    "fields": {
+      "name": "Артем Морозов",
+      "group": "11Б",
+      "teachers": [2, 4]
+    }
+  },
+  {
+    "model": "school.student",
+    "pk": 8,
+    "fields": {
+      "name": "Виктория Павлова",
+      "group": "11Б",
+      "teachers": [3, 5]
+    }
+  }
+]
